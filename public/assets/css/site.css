@@ -12,7 +12,7 @@ a:hover,a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
 .site-head nav,.site-foot nav{display:flex;gap:clamp(15px,2.8vw,40px);flex-wrap:wrap}
 .site-head nav a,.site-foot nav a,.site-foot .address,.site-head .monogram,.site-foot .monogram{color:inherit;margin:0;border:0;font-weight:500;letter-spacing:normal;text-transform:none;font-size:inherit}
 .site-head .monogram,.site-foot .monogram{font-size:1.4em;font-weight:800;letter-spacing:-.04em}
-.site-head .monogram,.site-head nav a:hover,.site-head [aria-current]{color:var(--green)}
+.site-head .monogram{color:var(--green)}
 .site-foot{background:var(--forest);color:white;padding:0;margin:0}
 .site-foot>div{flex-wrap:wrap;max-width:1440px}
 .site-foot h2{font-size:2em;letter-spacing:-.035em;line-height:1.1;color:white;margin:0 0 .25em}
@@ -48,8 +48,66 @@ main .cinelogo{object-fit:contain}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 body.academic main{--green:var(--blue)}
-body.academic .project-links a,body.academic .site-head nav a[aria-current]{color:var(--blue)}
-.home:has(#work:target) .site-head nav a:first-child{text-decoration:underline}
+body.academic .project-links a{color:var(--blue)}
 .home a.skip,.home .site-foot .address{font-weight:500}
 .home a.skip{color:var(--forest)}
-.site-head nav a:hover,.site-foot nav a:hover,.site-foot .address:hover,.home .site-foot a:hover,.home .site-head a:hover{text-decoration:underline}
+.site-foot nav a:hover,.site-foot .address:hover,.home .site-foot a:hover,.home .site-head .monogram:hover{text-decoration:underline}
+
+/* Keep the indicator out of the navigation's line box. */
+.site-head nav a {
+  position: relative;
+  text-decoration: none;
+}
+.site-head nav a::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -.18em;
+  height: 3px;
+  background: var(--sky);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .2s ease-out;
+}
+.site-head nav a:is(:hover, :focus-visible, [aria-current]),
+.home:has(#work:target) .site-head nav a:first-child {
+  color: var(--accent);
+  text-decoration: none;
+}
+.site-head nav a:is(:hover, :focus-visible, [aria-current])::after,
+.home:has(#work:target) .site-head nav a:first-child::after {
+  transform: scaleX(1);
+}
+.site-head nav a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 6px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-head nav a::after { transition: none }
+}
+
+.copy-email {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  vertical-align: middle;
+  padding: 0;
+  margin: -6px 0 -6px 4px;
+  width: 36px;
+  height: 36px;
+  color: var(--sky);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.copy-email:hover, .copy-email:focus-visible { color: white }
+.copy-email:focus-visible { outline-color: var(--sky); outline-offset: 0 }
+.copy-email svg { width: 19px; height: 19px }
+.copy-status {
+  position: absolute;
+  right: 0;
+  top: calc(100% - 4px);
+  white-space: nowrap;
+  font: 14px/1.2 Switzer, Arial, sans-serif;
+  color: white;
+  background: var(--forest);
+}
