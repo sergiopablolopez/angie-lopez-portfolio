@@ -47,3 +47,9 @@ main .cinelogo{object-fit:contain}
  .about .facts,.about .race{flex-wrap:wrap;gap:12px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body.academic main{--green:var(--blue)}
+body.academic .project-links a,body.academic .site-head nav a[aria-current]{color:var(--blue)}
+.home:has(#work:target) .site-head nav a:first-child{text-decoration:underline}
+.home a.skip,.home .site-foot .address{font-weight:500}
+.home a.skip{color:var(--forest)}
+.site-head nav a:hover,.site-foot nav a:hover,.site-foot .address:hover,.home .site-foot a:hover,.home .site-head a:hover{text-decoration:underline}
