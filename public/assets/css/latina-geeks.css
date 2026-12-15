@@ -1,0 +1,87 @@
+
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--forest);font:17px/1.55 Arial,Helvetica,sans-serif}
+a{color:var(--green);text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+header,main,.bottom{max-width:1440px;margin:auto;padding:24px 5%}
+header{display:flex;justify-content:space-between;align-items:center}
+header a{font-size:28px;font-weight:800}
+nav a{font-size:16px;margin-left:26px;font-weight:500}
+nav a:first-child{border-bottom:1px solid var(--green)}
+main{padding-top:12px}
+.layout{display:grid;grid-template-columns:minmax(240px,31%) minmax(0,1fr);gap:6%;align-items:start;margin-top:28px}
+aside{position:sticky;top:24px;max-height:calc(100vh - 48px);overflow:auto;padding-right:20px;border-right:1px solid #dce5dd}
+h1,h2,h3{line-height:1.12;color:var(--green);margin:0 0 16px}
+h1{font-size:clamp(28px,3.1vw,48px);letter-spacing:-1.6px}
+h2{font-size:34px;letter-spacing:-.8px}
+h3{font-size:21px}
+small,.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.1px;color:var(--green);text-transform:uppercase}
+.stroke{width:86px;height:4px;background:var(--sky);transform:rotate(-1deg);margin:0 0 20px}
+.logos{display:flex;gap:25px;margin:18px 0}
+.logos>div{flex:1}
+.logos img{display:block;height:65px;max-width:100%;object-fit:contain;object-position:left;margin:7px 0}
+.logos span{font-size:12px;display:block}
+.role{font-weight:700;line-height:1.3;margin:4px 0}
+.muted{color:#66736b;font-size:14px}
+hr{border:0;border-top:1px solid #dce5dd;margin:18px 0}
+.metric{display:flex;align-items:center;gap:14px;margin:10px 0}
+.metric b{font-size:32px;line-height:1;color:var(--green);min-width:70px}
+.metric span{font-size:13px;line-height:1.3}
+.links a{display:block;font-size:14px;margin:7px 0}
+article>img{width:100%;display:block}
+section{margin:36px 0}
+p{margin:0 0 14px}
+.blue,.sage{padding:30px;background:var(--sky)}
+.sage{background:#e5eee6}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.photos img{width:100%;display:block}
+.photos figure{margin:0}
+.photos figcaption{font-size:12px;margin:6px 0 12px}
+.platform{background:#fff0ae;padding:22px;margin-top:20px;font-size:29px;font-weight:700;color:var(--green)}
+.tactics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tactics p{font-size:15px}
+.bottom{display:flex;justify-content:space-between;border-top:1px solid #dce5dd}
+footer{background:var(--forest);color:white;padding:36px 5%}
+footer h2,footer a{color:white}
+footer .email{color:var(--sky)}
+footer .footline{display:flex;justify-content:space-between;border-top:1px solid #667d6d;margin-top:24px;padding-top:12px;font-size:13px}
+@media(max-width:760px){.layout{display:block}
+aside{position:static;max-height:none;overflow:visible;border:0;padding:0;margin-bottom:30px}
+h1{font-size:40px}
+.tactics{grid-template-columns:1fr}
+nav a{margin-left:12px}
+.photos{gap:8px}
+}
+
+
+.photos img[alt="Team at dairy production facility"]{height:auto;transform:none;clip-path:none;box-shadow:7px 7px 0 var(--sky);margin-bottom:9px;}
+
+.hero{background:#080808;color:white;display:grid;place-items:center;padding:45px 20px 24px;min-height:270px}
+.hero img{width:min(80%,340px);display:block}
+.hero p{font-size:15px;text-align:center}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.post{aspect-ratio:4/5;background:#e5eee6;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;gap:12px}
+.posticon{font-size:36px}
+.post small{font-size:10px}
+@media(max-width:600px){.posts{grid-template-columns:1fr 1fr}
+.steps{grid-template-columns:1fr}
+}
+
+.posts{align-items:start}
+.post{aspect-ratio:auto;background:white;padding:0;gap:6px;align-items:stretch;justify-content:flex-start;text-align:left}
+.post img{display:block;width:100%;height:auto;border:1px solid #e5eee6;aspect-ratio:9/16;object-fit:contain;background:#f7f8f7}
+.postcaption{font-size:14px;line-height:1.3;color:var(--forest)}
+.post small{padding-bottom:10px}
+.post:hover img{outline:2px solid var(--sky);outline-offset:2px}
+
+.hero.lg{background:#fff;border:1px solid #dce5dd;color:var(--forest)}
+.hero.lg img{width:min(75%,300px)}
+.story{display:grid;grid-template-columns:minmax(0,36%) 1fr;gap:24px;align-items:center;padding:24px 0;border-bottom:1px solid #dce5dd}
+.story img{width:100%;display:block;box-shadow:5px 5px 0 var(--sky)}
+.story p{font-size:15px;margin:10px 0}
+.result{color:var(--green);font-size:23px}
+.metric b{min-width:100px}
+@media(max-width:500px){.story{grid-template-columns:1fr}
+.story img{max-width:240px}
+}

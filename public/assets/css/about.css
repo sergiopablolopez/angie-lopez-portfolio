@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+body{margin:0;color:var(--forest);background:white;font-family:Switzer,Arial,sans-serif;font-size:20px;line-height:1.4}
+header,section,footer>div{max-width:1200px;margin:auto;padding:38px 5.4%}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:28px}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+.mark{font-weight:800;font-size:32px;color:var(--green)}
+h1,h2,h3,strong,.num{color:var(--green)}
+h1{font-size:clamp(36px,4.3vw,52px);line-height:1.08;margin:12px 0 22px}
+h2{font-size:clamp(30px,3.7vw,44px);line-height:1.12;margin:10px 0 16px}
+h3{margin:0;font-size:26px}
+p{margin:0 0 18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.global{background:#e5ede6}
+.global .two{grid-template-columns:37% 1fr}
+.label{font-size:17px;font-weight:bold;color:var(--green)}
+.label:after{content:'';display:inline-block;width:80px;height:2px;background:var(--sky);margin:0 0 5px 18px}
+img{display:block;width:100%;height:auto}
+figure{margin:0}
+figcaption{font-size:16px;margin-top:6px}
+.athlete{display:grid;grid-template-columns:32% 1fr;gap:30px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:8px;padding:16px 8px}
+.blue{background:var(--sky)}
+.num{font-size:clamp(22px,3.1vw,38px);font-weight:800;line-height:1.2}
+.stats small{font-size:15px;display:block;margin-top:5px}
+.race{display:flex;gap:35px;align-items:center;margin:20px 0}
+.race img{width:120px}
+.club{width:60%;margin:45px auto}
+.facts{display:flex;gap:40px;font-size:17px}
+footer{background:var(--forest);color:white}
+footer h2{color:white}
+footer hr{border:0;border-top:1px solid #819087}
+footer .mark{color:white}
+.footrow{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+@media(max-width:700px){body{font-size:17px}
+header,section,footer>div{padding:24px 5%}
+.two,.global .two,.athlete{grid-template-columns:1fr;gap:20px}
+nav{gap:14px}
+.club{max-width:150px;margin:20px auto}
+.facts{gap:20px}
+.stats small{font-size:12px}
+}

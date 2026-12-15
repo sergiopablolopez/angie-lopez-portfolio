@@ -1,0 +1,8 @@
+{
+  "outputDirectory": "public",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/Angie-Lopez-Resume.pdf", "destination": "/assets/pdfs/angelina-lopez-resume.pdf", "permanent": false },
+    { "source": "/Angie-Lopez-Resume.html", "destination": "/resume/", "permanent": false }
+  ]
+}
