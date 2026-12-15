@@ -30,7 +30,9 @@ a:hover,a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
 .layout aside{position:sticky;top:24px;max-height:calc(100vh - 48px);overflow:auto}
 aside a.slide-link{display:block;margin:10px 0}
 main img{max-width:100%}
-main .cinelogo{object-fit:contain}
+/* Center the wordmark within the supplied square image, cropping only white space. */
+.logo img.cinema-wordmark{width:min(100%,340px);aspect-ratio:4/1;object-fit:cover}
+main .cinelogo{width:225px;object-fit:cover}
 .button:hover,.cta:hover{background:var(--forest);color:white}
 @media(max-width:960px){
  .layout{display:block}
