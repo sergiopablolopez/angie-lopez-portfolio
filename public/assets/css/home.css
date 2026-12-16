@@ -58,3 +58,7 @@
  .professional a:first-child h3{font-size:1.5em}
  .home section h3{font-size:1.4em}
 }
+
+/* Fit each degree to the actual text column, with a readable minimum on phones. */
+.welcome > div { container-type: inline-size }
+.welcome strong { display: block; font-size: clamp(16px, 3.35cqw, 1em); text-wrap: balance }
