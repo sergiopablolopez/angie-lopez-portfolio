@@ -29,10 +29,22 @@
 <div class="stroke">
 </div>
 <small>Brand</small>
-<div class="good-logo">
-<img alt="Goodwill official logo, supplied artwork" src="/assets/images/goodwill/7977b224e690.webp" style="display:block;width:100%;max-width:250px;height:auto;margin:auto;background:#000;">
-<strong style="display:none;color:#005daa;font-size:32px">goodwill</strong>
-</div>
+<svg class="good-logo" viewBox="41 40 320 448" width="105" height="147" role="img" aria-label="Goodwill">
+  <!-- The supplied WebP has a checkerboard printed around the logo and inside the ®. -->
+  <defs>
+    <image id="goodwill-art" href="/assets/images/goodwill/sidebar.webp" width="400" height="540"/>
+    <clipPath id="goodwill-panel"><rect x="41" y="40" width="317" height="412"/></clipPath>
+    <clipPath id="goodwill-mark"><rect x="330" y="457" width="31" height="31"/></clipPath>
+    <filter id="goodwill-ink" color-interpolation-filters="sRGB">
+      <feColorMatrix values="0 0 0 0 0
+                             0 0 0 0 0
+                             0 0 0 0 0
+                             0 -1.2 0 0 1.05"/>
+    </filter>
+  </defs>
+  <use href="#goodwill-art" clip-path="url(#goodwill-panel)"/>
+  <use href="#goodwill-art" clip-path="url(#goodwill-mark)" filter="url(#goodwill-ink)"/>
+</svg>
 <hr>
 <small>School</small>
 <p>
