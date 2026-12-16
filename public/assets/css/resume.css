@@ -10,7 +10,7 @@ header{display:flex;justify-content:space-between;align-items:center;height:100p
 nav{display:flex;gap:28px}
 nav a[aria-current]{text-decoration:underline;text-underline-offset:5px}
 .intro{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:48px 0 32px}
-.eyebrow{font-size:12px;letter-spacing:1.6px;font-weight:600;color:var(--green)}
+.eyebrow{font-size:16px;line-height:1.4;font-weight:700;color:var(--green)}
 h1{font-size:64px;line-height:1;margin:12px 0 20px;color:var(--green);letter-spacing:-3px}
 h1:after{content:'';display:block;width:100px;height:4px;background:var(--sky);margin-top:12px}
 .intro p{margin:0}
