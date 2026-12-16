@@ -164,6 +164,6 @@ h1,h2,h3,small,.eyebrow,.metrics b,.mini-metrics b,article a,aside a{color:var(-
 .slidepair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .slidepair figure{margin:0}
 .platform h2{color:white}
-.brand-lafc img{width:240px;max-width:100%;height:auto;display:block;margin:12px 0 16px}
+.brand-lafc img{width:105px;max-width:100%;height:auto;display:block;margin:12px 0 16px}
 @media(max-width:760px){.slidepair{grid-template-columns:1fr}
 }
