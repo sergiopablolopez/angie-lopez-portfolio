@@ -127,3 +127,5 @@ aside .mini-metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-ali
 .hero.good img{display:block;width:100%;height:auto;object-fit:contain}
 .good-logo img{object-fit:contain}
 
+
+.project-links .registered { font-size: .52em; line-height: 0; vertical-align: .66em; margin-left: .08em }
