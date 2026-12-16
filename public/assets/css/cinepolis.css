@@ -153,7 +153,8 @@ aside .capabilities{font-size:14px}
 .premiere div{padding:26px 12px;display:grid;place-items:center;min-height:130px;font-size:clamp(20px,3vw,38px);font-weight:800;text-align:center}
 .premiere div:first-child{background:#f4c2d9;color:#8b2354}
 .premiere div:last-child{background:#302b29;color:#f2bd83}
-.quote{font-size:26px;font-weight:700;line-height:1.3;color:var(--green)}
+.blue:has(> .quote){container-type:inline-size}
+.quote{font-size:clamp(20px,3.42cqw,26px);text-wrap:balance;font-weight:700;line-height:1.3;color:var(--green)}
 .press a{display:block;margin:10px 0}
 .press{border-top:1px solid #dce5dd;padding-top:20px}
 @media(max-width:500px){.journey strong{font-size:12px}
