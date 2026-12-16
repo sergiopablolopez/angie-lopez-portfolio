@@ -143,3 +143,4 @@ article h2,article h3,aside h1,aside small,aside .eyebrow,article a,aside a,.bot
 .metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:760px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+.project-links .registered { font-size: .52em; line-height: 0; vertical-align: .66em; margin-left: .08em }
